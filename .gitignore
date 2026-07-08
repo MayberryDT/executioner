@@ -1,0 +1,38 @@
+# Logs
+logs
+*.log
+logs*.txt
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+.worktrees/
+dist
+dist-ssr
+*.local
+.env
+.env.*
+!.env.example
+
+# Local/private planning and generated analysis
+supabase/.temp/
+*.lnk
+ui-polish-ledger.md
+test-service-key.js
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Local Netlify folder
+.netlify

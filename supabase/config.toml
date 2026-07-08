@@ -1,0 +1,56 @@
+project_id = "executioner-local"
+
+[auth]
+site_url = "https://executionr.app"
+additional_redirect_urls = [
+  "https://executionr.app",
+  "https://executionr.app/auth/callback",
+  "https://www.executionr.app",
+  "https://www.executionr.app/auth/callback",
+  "http://localhost:5173/auth/callback",
+  "https://executionr.com",
+  "https://www.executionr.com",
+  "https://*.pages.dev",
+  "https://*.pages.dev/*",
+  "https://executioner.netlify.app",
+  "https://executioner.netlify.app/*",
+  "https://main--executioner.netlify.app",
+  "https://main--executioner.netlify.app/*",
+  "https://deploy-preview-*--executioner.netlify.app",
+  "https://deploy-preview-*--executioner.netlify.app/*",
+  "https://*.netlify.app",
+  "https://*.netlify.app/*"
+]
+
+[functions.process-brain-dump]
+verify_jwt = false
+
+[functions.access-key-exchange]
+verify_jwt = false
+
+[functions.access-key-rotate]
+verify_jwt = false
+
+[functions.access-key-init]
+verify_jwt = false
+
+[functions.provision-user]
+verify_jwt = false
+
+[functions.create-checkout-session]
+verify_jwt = false
+
+[functions.check-access]
+verify_jwt = false
+
+[functions.create-portal-session]
+verify_jwt = false
+
+[functions.dev-provision]
+verify_jwt = true
+
+[functions.dev-login]
+verify_jwt = false
+
+[functions.transcribe-audio]
+verify_jwt = true
